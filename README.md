@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Looking for a full factory simulator?** These simulators generate sensor data. [Miravo](https://github.com/litmusautomation/miravo) is the newer open-source project: it simulates a whole factory, with machines that interact and failures that propagate, live over OPC UA, Modbus TCP, S7, MQTT and Sparkplug B. Start at [miravo.litmus.io](https://miravo.litmus.io).
+
 <div align="center">
 
   <img src="https://patchmanager.com/wp-content/uploads/iot.png" alt="logo"/>
